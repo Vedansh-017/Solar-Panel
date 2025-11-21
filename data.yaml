@@ -2,19 +2,14 @@ train: ../train/images
 val: ../valid/images
 test: ../test/images
 
-nc: 7
-names:
-  - Bird Drop
-  - Dusty
-  - Electrical Damage
-  - Physical Damage
-  - Snow
-  - Leaves
-  - Clean
+nc: 5
+names: ['Bird Drop', 'Physical Damage', 'Dusty', 'Clean', 'Snow']
 
 roboflow:
   workspace: vedansh-jczgr
-  project: my-first-project-9aw3j
-  version: 4
+  project: solar-panels-lastyuan-rxqcc-rbyyk
+  version: 1
   license: CC BY 4.0
-  url: https://universe.roboflow.com/vedansh-jczgr/my-first-project-9aw3j/dataset/4
+  url: https://universe.roboflow.com/vedansh-jczgr/solar-panels-lastyuan-rxqcc-rbyyk/dataset/1
+
+task: detect

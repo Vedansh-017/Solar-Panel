@@ -33,12 +33,13 @@ if __name__ == "__main__":
     # 4. RUN INFERENCE ON TEST IMAGES
     # ------------------------------------------------------
     model.predict(
-        source="D:/minor/test/images",      # folder of test images
+        source="D:/minor/train/images",      # folder of test images
         save=True,                    # save predictions
         save_txt=True,                # save YOLO label predictions
         project="inference_results",
-        name="test_output",
-        device=0
+        name="test_output", 
+        device=0,
+        freeze=10
     )
 
     # ------------------------------------------------------
