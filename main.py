@@ -1,4 +1,5 @@
 from ultralytics import YOLO
+import torch
 
 if __name__ == "__main__":
     
@@ -41,7 +42,10 @@ if __name__ == "__main__":
         device=0,
         freeze=10
     )
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    model.to(device)
 
+    # model = model.device()
     # ------------------------------------------------------
     # 5. EXPORT MODEL (optional)
     # ------------------------------------------------------
