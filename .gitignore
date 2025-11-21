@@ -1,0 +1,30 @@
+# Ignore YOLO dataset folders
+train/
+valid/
+test/
+
+# Or if inside a dataset folder
+datasets/train/
+datasets/valid/
+datasets/test/
+
+# Ignore Roboflow YAML configs
+*.cache
+*.zip
+
+# Ignore model weights
+*.pt
+*.onnx
+*.engine
+runs/
+
+# Ignore virtual environment
+venv/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
